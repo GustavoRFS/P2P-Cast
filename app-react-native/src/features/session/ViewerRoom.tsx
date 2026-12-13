@@ -31,6 +31,7 @@ export function ViewerRoom({ peerId }: { peerId: string }) {
                     badge="AO VIVO"
                     muted={!viewer.audioOn}
                     volume={viewer.volume}
+                    hideOverlayOnIdle={live}
                     placeholder={viewer.mode === "error" ? (
                         <Text className="text-[12px] text-muted">A transmissão não está disponível.</Text>
                     ) : (
